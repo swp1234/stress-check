@@ -3,21 +3,23 @@
     --primary-light: #ec7063;
     --success: #2ecc71;
     --bg: #0f0f23;
-    --surface: rgba(255,255,255,0.06);
-    --border: rgba(255,255,255,0.08);
-    --text: #f0f0f5;
-    --text-sec: #a0a0b8;
-    --text-dim: #9292b2;
+    --surface: #10182a;
+    --surface-elevated: #18233a;
+    --border: #262442;
+    --text: #f0f0ff;
+    --text-sec: #a5a0d0;
+    --text-dim: #928dbc;
 }
 
 /* Light Mode */
 [data-theme="light"] {
-    --bg: #f5f5fa;
-    --surface: rgba(0,0,0,0.06);
-    --border: rgba(0,0,0,0.08);
-    --text: #1a1a2e;
-    --text-sec: #5a5a70;
-    --text-dim: #a0a0b8;
+    --bg: #f4f2fa;
+    --surface: #ffffff;
+    --surface-elevated: #efefff;
+    --border: #dfdced;
+    --text: #1a1028;
+    --text-sec: #5a4a70;
+    --text-dim: #64748b;
 }
 
 [data-theme="light"] .option-btn {
@@ -373,6 +375,11 @@ body {
 
 .question-card {
     width: 100%;
+    padding: 24px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.05);
     animation: slideIn 0.4s ease;
     gap: 16px;
 }
@@ -386,13 +393,21 @@ body {
 
 .q-category {
     font-size: 12px;
-    color: var(--text-sec);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #00e5ff;
     text-align: center;
-    background: rgba(231,76,60,0.12);
-    padding: 4px 12px;
-    border-radius: 12px;
+    background: var(--surface-elevated);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 999px;
     display: inline-block;
     margin: 0 auto;
+}
+
+[data-theme="light"] .q-category {
+    color: #4338ca;
 }
 
 .q-options {
@@ -407,7 +422,7 @@ body {
     align-items: center;
     gap: 12px;
     width: 100%;
-    padding: 16px 20px;
+    padding: 15px 18px;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 14px;
@@ -416,7 +431,7 @@ body {
     cursor: pointer;
     transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     text-align: left;
-    min-height: 48px;
+    min-height: 52px;
     position: relative;
     overflow: hidden;
 }
@@ -442,10 +457,10 @@ body {
 .option-btn:hover::before { left: 100%; }
 
 .option-btn.selected {
-    background: rgba(231,76,60,0.25);
-    border-color: var(--primary);
-    transform: scale(0.97);
-    box-shadow: 0 0 20px rgba(231,76,60,0.3);
+    background: var(--surface-elevated);
+    border: 2px solid var(--primary);
+    transform: scale(0.985);
+    box-shadow: 0 0 20px rgba(231,76,60,0.28);
 }
 
 .option-btn:disabled {
