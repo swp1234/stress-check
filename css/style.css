@@ -1,14 +1,14 @@
 :root {
-    --primary: #e74c3c;
-    --primary-light: #ec7063;
+    --primary: #f46056;
+    --primary-light: #fb7185;
     --success: #2ecc71;
-    --bg: #0f0f23;
-    --surface: #10182a;
-    --surface-elevated: #18233a;
-    --border: #262442;
-    --text: #f0f0ff;
-    --text-sec: #a5a0d0;
-    --text-dim: #928dbc;
+    --bg: #090d16;
+    --surface: #111827;
+    --surface-elevated: #1a2336;
+    --border: #273147;
+    --text: #f1f5f9;
+    --text-sec: #cbd5e1;
+    --text-dim: #94a3b8;
 }
 
 /* Light Mode */
@@ -396,7 +396,7 @@ body {
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: #00e5ff;
+    color: #38bdf8;
     text-align: center;
     background: var(--surface-elevated);
     border: 1px solid var(--border);
