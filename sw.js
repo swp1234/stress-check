@@ -1,4 +1,4 @@
-const CACHE_NAME = 'stress-check-v6-harmony26';
+const CACHE_NAME = 'stress-check-v7-bridge220';
 const SCOPE = '/stress-check/';
 const urlsToCache = [
     './',
