@@ -1,3 +1,19 @@
+const STORY_CARD_FONT = '"Outfit", "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+const STORY_CARD_I18N = {
+    en: { rendering: '\u23F3 Rendering...', shared: '\u2713 Shared!', saved: '\u2713 Saved to Photos!', shareTitle: 'My Stress Level Profile', shareText: 'Check your autonomic stress level on DopaBrain: https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  AUTONOMIC HEALTH', header: 'STRESS LEVEL DIAGNOSIS', protocolTitle: '\u26A1 SOMATIC REGULATION PROTOCOL', protocolLine1: 'Take 2 consecutive nasal inhales + 1 long oral exhale', protocolLine2: 'to rapidly signal safety to your amygdala and heart rate.', footerCta: 'Test your autonomic stress level at' },
+    ko: { rendering: '\u23F3 생성 중...', shared: '\u2713 공유 완료!', saved: '\u2713 이미지 저장 완료!', shareTitle: '나의 스트레스 지수 프로필', shareText: 'DopaBrain에서 자율신경 스트레스 지수를 확인해 보세요: https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  자율신경 웰니스', header: '스트레스 반응 리포트', protocolTitle: '\u26A1 신체 안정화 호흡 프로토콜', protocolLine1: '코로 2번 연속 짧게 들이마시고 입으로 길게 내쉬면', protocolLine2: '편도체와 심박수에 즉각적인 안정 신호를 전달합니다.', footerCta: '나의 스트레스 반응 확인하기' },
+    zh: { rendering: '\u23F3 生成中...', shared: '\u2713 已分享!', saved: '\u2713 已保存图片!', shareTitle: '我的压力指数报告', shareText: '来 DopaBrain 测测你的自主神经压力水平：https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  自主神经健康', header: '压力反应自测报告', protocolTitle: '\u26A1 躯体减压呼吸法', protocolLine1: '鼻吸两次（短+补吸）后用嘴缓慢长呼气，', protocolLine2: '帮助快速平复心率并向杏仁核传递安全信号。', footerCta: '在线测试你的压力水平' },
+    ja: { rendering: '\u23F3 作成中...', shared: '\u2713 共有しました!', saved: '\u2713 画像を保存しました!', shareTitle: '私のストレス診断カード', shareText: 'DopaBrainで自律神経ストレス度をチェック: https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  自律神経セルフケア', header: 'ストレス反応レポート', protocolTitle: '\u26A1 ソマティック安定呼吸', protocolLine1: '鼻から2回吸って口から長く吐き出す生理的ため息で、', protocolLine2: '心拍数と扁桃体へ素早く安心のサインを届けます。', footerCta: 'あなたのストレス傾向を無料でチェック' },
+    es: { rendering: '\u23F3 Generando...', shared: '\u2713 ¡Compartido!', saved: '\u2713 ¡Guardado en fotos!', shareTitle: 'Mi perfil de nivel de estrés', shareText: 'Evalúa tu respuesta autonómica al estrés en DopaBrain: https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  SALUD AUTONÓMICA', header: 'RESUMEN DE ESTRÉS', protocolTitle: '\u26A1 PROTOCOLO SOMÁTICO DE CALMA', protocolLine1: 'Inhala 2 veces seguidas por la nariz y exhala largo por la boca', protocolLine2: 'para enviar una señal rápida de calma a tu sistema nervioso.', footerCta: 'Evalúa tu nivel de estrés en' },
+    pt: { rendering: '\u23F3 Gerando...', shared: '\u2713 Compartilhado!', saved: '\u2713 Salvo nas fotos!', shareTitle: 'Meu perfil de nível de estresse', shareText: 'Confira seu nível de estresse autonômico no DopaBrain: https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  SAÚDE AUTONÔMICA', header: 'RESUMO DE ESTRESSE', protocolTitle: '\u26A1 PROTOCOLO SOMÁTICO DE CALMA', protocolLine1: 'Faça 2 inspirações nasais seguidas + 1 expiração longa pela boca', protocolLine2: 'para sinalizar segurança rápida ao seu sistema nervoso.', footerCta: 'Avalie seu nível de estresse em' },
+    de: { rendering: '\u23F3 Wird erstellt...', shared: '\u2713 Geteilt!', saved: '\u2713 Gespeichert!', shareTitle: 'Mein Stress-Profil', shareText: 'Prüfe dein autonomes Stresslevel auf DopaBrain: https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  AUTONOME BALANCE', header: 'STRESS-AUSWERTUNG', protocolTitle: '\u26A1 SOMATISCHES ATEMPROTOKOLL', protocolLine1: '2x kurz durch die Nase einatmen + 1x lang durch den Mund ausatmen,', protocolLine2: 'um Herzfrequenz und Amygdala rasch Sicherheit zu signalisieren.', footerCta: 'Teste dein Stresslevel unter' },
+    fr: { rendering: '\u23F3 Création...', shared: '\u2713 Partagé !', saved: '\u2713 Enregistré !', shareTitle: 'Mon profil de stress', shareText: 'Évaluez votre niveau de stress sur DopaBrain : https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  ÉQUILIBRE AUTONOME', header: 'BILAN DE STRESS', protocolTitle: '\u26A1 PROTOCOLE SOMATIQUE D\'APAISEMENT', protocolLine1: 'Prenez 2 inspirations nasales suivies d\'une longue expiration orale', protocolLine2: 'pour calmer rapidement le rythme cardiaque et l\'amygdale.', footerCta: 'Évaluez votre niveau de stress sur' },
+    ru: { rendering: '\u23F3 Создание...', shared: '\u2713 Поделились!', saved: '\u2713 Сохранено!', shareTitle: 'Мой профиль уровня стресса', shareText: 'Проверьте свой уровень стресса на DopaBrain: https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  ВЕГЕТАТИВНЫЙ БАЛАНС', header: 'ПРОФИЛЬ СТРЕССА', protocolTitle: '\u26A1 СОМАТИЧЕСКИЙ ПРОТОКОЛ ДЫХАНИЯ', protocolLine1: 'Сделайте 2 вдоха носом подряд и 1 длинный выдох ртом,', protocolLine2: 'чтобы быстро подать сигнал безопасности нервной системе.', footerCta: 'Пройдите проверку стресса на' },
+    hi: { rendering: '\u23F3 बन रहा है...', shared: '\u2713 शेयर किया गया!', saved: '\u2713 फ़ोटो में सेव!', shareTitle: 'मेरा स्ट्रेस लेवल प्रोफ़ाइल', shareText: 'DopaBrain पर अपना स्ट्रेस लेवल जांचें: https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  ऑटोनॉमिक हेल्थ', header: 'स्ट्रेस प्रोफ़ाइल कार्ड', protocolTitle: '\u26A1 सोमैटिक शांत श्वास तकनीक', protocolLine1: 'नाक से लगातार 2 सांस अंदर लें और मुंह से 1 लंबी सांस छोड़ें,', protocolLine2: 'ताकि हृदय गति और नर्वस सिस्टम को तुरंत सुरक्षा का संकेत मिले।', footerCta: 'अपना स्ट्रेस लेवल यहाँ जांचें' },
+    id: { rendering: '\u23F3 Membuat...', shared: '\u2713 Dibagikan!', saved: '\u2713 Tersimpan!', shareTitle: 'Profil Tingkat Stres Saya', shareText: 'Cek respons stres otonom Anda di DopaBrain: https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  KESEHATAN OTONOM', header: 'RINGKASAN TINGKAT STRES', protocolTitle: '\u26A1 PROTOKOL REGULASI SOMATIK', protocolLine1: 'Tarik napas hidung 2 kali berurutan + hembuskan panjang lewat mulut', protocolLine2: 'untuk mengirim sinyal tenang cepat ke sistem saraf dan detak jantung.', footerCta: 'Uji tingkat stres Anda di' },
+    tr: { rendering: '\u23F3 Hazırlanıyor...', shared: '\u2713 Paylaşıldı!', saved: '\u2713 Kaydedildi!', shareTitle: 'Stres Düzeyi Profilim', shareText: 'DopaBrain üzerinde otonom stres düzeyini kontrol et: https://dopabrain.com/stress-check/', brand: 'DOPABRAIN  \u2022  OTONOM SAĞLIK', header: 'STRES DÜZEYİ ÖZETİ', protocolTitle: '\u26A1 SOMATİK DENGELEME PROTOKOLÜ', protocolLine1: 'Burundan art arda 2 nefes alıp ağızdan 1 uzun nefes verin,', protocolLine2: 'kalp ritmine ve sinir sistemine hızla güven sinyali gönderin.', footerCta: 'Stres düzeyinizi ücretsiz ölçün:' }
+};
+
 class StressCheckApp {
     constructor() {
         this.currentQuestion = 0;
@@ -585,10 +601,16 @@ class StressCheckApp {
         }
     }
 
+    getStoryCopy() {
+        const lang = ((window.i18n && i18n.getCurrentLanguage && i18n.getCurrentLanguage()) || document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+        return STORY_CARD_I18N[lang] || STORY_CARD_I18N.en;
+    }
+
     generateAndShareCard() {
+        const sc = this.getStoryCopy();
         const btn = document.getElementById('btn-story-card');
         const orig = btn ? btn.textContent : '';
-        if (btn) { btn.textContent = '\u23F3 Rendering...'; btn.disabled = true; }
+        if (btn) { btn.textContent = sc.rendering; btn.disabled = true; }
 
         try {
             const canvas = this.renderStoryCardCanvas();
@@ -602,11 +624,11 @@ class StressCheckApp {
                     try {
                         await navigator.share({
                             files: [file],
-                            title: 'My Stress Level Profile',
-                            text: 'Check your autonomic stress level on DopaBrain: https://dopabrain.com/stress-check/'
+                            title: sc.shareTitle,
+                            text: sc.shareText
                         });
                         this.track('share', { method: 'story_card_native', app_name: 'stress-check' });
-                        if (btn) { btn.textContent = '\u2713 Shared!'; setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
+                        if (btn) { btn.textContent = sc.shared; setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
                         return;
                     } catch (shareErr) {
                         if (shareErr.name === 'AbortError') {
@@ -626,7 +648,7 @@ class StressCheckApp {
                 setTimeout(() => URL.revokeObjectURL(url), 10000);
 
                 this.track('share', { method: 'story_card_download', app_name: 'stress-check' });
-                if (btn) { btn.textContent = '\u2713 Saved to Photos!'; setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
+                if (btn) { btn.textContent = sc.saved; setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
             }, 'image/png');
         } catch (err) {
             console.warn('Stress story card failed:', err);
@@ -636,6 +658,7 @@ class StressCheckApp {
 
     renderStoryCardCanvas() {
         if (!this.stressLevel) return null;
+        const sc = this.getStoryCopy();
         const canvas = document.createElement('canvas');
         canvas.width = 1080;
         canvas.height = 1920;
@@ -674,12 +697,12 @@ class StressCheckApp {
         // Header
         ctx.textAlign = 'center';
         ctx.fillStyle = 'rgba(255, 255, 255, 0.55)';
-        ctx.font = '600 28px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
-        ctx.fillText('DOPABRAIN  \u2022  AUTONOMIC HEALTH', 540, 150);
+        ctx.font = '600 28px ' + STORY_CARD_FONT;
+        ctx.fillText(sc.brand, 540, 150);
 
         ctx.fillStyle = '#ffffff';
-        ctx.font = '800 44px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
-        ctx.fillText('STRESS LEVEL DIAGNOSIS', 540, 220);
+        ctx.font = '800 44px ' + STORY_CARD_FONT;
+        ctx.fillText(sc.header, 540, 220);
 
         // Central emoji avatar
         ctx.save();
@@ -691,18 +714,18 @@ class StressCheckApp {
         ctx.strokeStyle = themeColor;
         ctx.stroke();
 
-        ctx.font = '120px -apple-system, BlinkMacSystemFont, sans-serif';
+        ctx.font = '120px ' + STORY_CARD_FONT;
         ctx.textBaseline = 'middle';
         ctx.fillText(emoji, 540, 465);
         ctx.restore();
 
         // Level title & subtitle
         ctx.fillStyle = themeColor;
-        ctx.font = '800 60px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        ctx.font = '800 58px ' + STORY_CARD_FONT;
         ctx.fillText(levelTitle, 540, 680);
 
         ctx.fillStyle = 'rgba(255, 255, 255, 0.75)';
-        ctx.font = '500 28px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        ctx.font = '500 28px ' + STORY_CARD_FONT;
         ctx.fillText(levelSub, 540, 735);
 
         // 5 Category Breakdown
@@ -731,7 +754,7 @@ class StressCheckApp {
 
             ctx.textAlign = 'left';
             ctx.fillStyle = '#e2e8f0';
-            ctx.font = '600 28px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+            ctx.font = '600 28px ' + STORY_CARD_FONT;
             ctx.fillText(label, 150, y + 48);
 
             ctx.fillStyle = 'rgba(255, 255, 255, 0.12)';
@@ -745,7 +768,7 @@ class StressCheckApp {
 
             ctx.textAlign = 'right';
             ctx.fillStyle = '#ffffff';
-            ctx.font = '700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+            ctx.font = '700 26px ' + STORY_CARD_FONT;
             ctx.fillText(pct + '%', 920, y + 48);
 
             ctx.restore();
@@ -763,23 +786,23 @@ class StressCheckApp {
 
         ctx.textAlign = 'center';
         ctx.fillStyle = '#38bdf8';
-        ctx.font = '700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
-        ctx.fillText('\u26A1 SOMATIC REGULATION PROTOCOL', 540, 1425);
+        ctx.font = '700 26px ' + STORY_CARD_FONT;
+        ctx.fillText(sc.protocolTitle, 540, 1425);
 
         ctx.fillStyle = 'rgba(255, 255, 255, 0.88)';
-        ctx.font = '500 28px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
-        ctx.fillText('Take 2 consecutive nasal inhales + 1 long oral exhale', 540, 1485);
-        ctx.fillText('to rapidly signal safety to your amygdala and heart rate.', 540, 1525);
+        ctx.font = '500 26px ' + STORY_CARD_FONT;
+        ctx.fillText(sc.protocolLine1, 540, 1485);
+        ctx.fillText(sc.protocolLine2, 540, 1525);
         ctx.restore();
 
         // Footer
         ctx.textAlign = 'center';
         ctx.fillStyle = 'rgba(255, 255, 255, 0.5)';
-        ctx.font = '500 28px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
-        ctx.fillText('Test your autonomic stress level at', 540, 1680);
+        ctx.font = '500 28px ' + STORY_CARD_FONT;
+        ctx.fillText(sc.footerCta, 540, 1680);
 
         ctx.fillStyle = '#ffffff';
-        ctx.font = '700 38px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        ctx.font = '700 38px ' + STORY_CARD_FONT;
         ctx.fillText('dopabrain.com/stress-check', 540, 1740);
 
         return canvas;
