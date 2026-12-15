@@ -23,7 +23,7 @@
             if (languages.has(lang)) { clean.searchParams.set('lang', lang); document.documentElement.lang = lang; }
             if (sources.has(source)) clean.searchParams.set('source', source);
             if (incoming.searchParams.get('start') === '1' && surfaces.has(surface)) { clean.searchParams.set('start','1'); clean.searchParams.set('surface',surface); }
-            history.replaceState({}, '', clean.pathname + clean.search);
+            history.replaceState({}, '', clean.pathname + clean.search + (incoming.hash || ''));
         })();
     </script>
     <script src="/portal/js/ad-loader.js"></script>
@@ -498,5 +498,6 @@
     <script src="js/data.js" defer></script>
     <script src="js/app.js" defer></script>
 
+    <script src="/portal/js/viral-challenge-bar.js" defer></script>
 </body>
 </html>
