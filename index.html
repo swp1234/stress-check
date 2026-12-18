@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-stress-check-contract="2026-09-03">
+<html lang="en" data-stress-check-contract="2026-09-03" data-theme="light" data-dopabrain-theme="d">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -218,8 +218,9 @@
     <!-- CSS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/stress-d.css?v=20261218">
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
 
     <!-- Preload critical scripts -->
@@ -238,52 +239,68 @@
         </div>
     </div>
 
-    <!-- Theme Toggle -->
-    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode" title="Theme toggle">🌙</button>
-
-    <!-- Language Selector -->
-    <div class="language-selector">
-        <button id="lang-toggle" class="lang-btn">🌐</button>
-        <div id="lang-menu" class="lang-menu hidden">
-            <button class="lang-option" data-lang="ko">🇰🇷 한국어</button>
-            <button class="lang-option" data-lang="en">🇺🇸 English</button>
-            <button class="lang-option" data-lang="zh">🇨🇳 中文</button>
-            <button class="lang-option" data-lang="hi">🇮🇳 हिन्दी</button>
-            <button class="lang-option" data-lang="ru">🇷🇺 Русский</button>
-            <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
-            <button class="lang-option" data-lang="es">🇪🇸 Español</button>
-            <button class="lang-option" data-lang="pt">🇧🇷 Português</button>
-            <button class="lang-option" data-lang="id">🇮🇩 Indonesia</button>
-            <button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button>
-            <button class="lang-option" data-lang="de">🇩🇪 Deutsch</button>
-            <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
-        </div>
-    </div>
+    <div class="stress-shell">
+        <header class="stress-site-header">
+            <a href="/" class="stress-brand" aria-label="DopaBrain Home">
+                <img src="/portal/img/d/logo.svg" alt="" class="stress-brand-logo" width="34" height="34" decoding="async">
+                <span class="stress-brand-name">DopaBrain</span>
+            </a>
+            <div class="stress-header-actions">
+                <div class="language-selector">
+                    <button id="lang-toggle" class="lang-btn" type="button" aria-label="Language">🌐</button>
+                    <div id="lang-menu" class="lang-menu hidden">
+                        <button class="lang-option" data-lang="ko">🇰🇷 한국어</button>
+                        <button class="lang-option" data-lang="en">🇺🇸 English</button>
+                        <button class="lang-option" data-lang="zh">🇨🇳 中文</button>
+                        <button class="lang-option" data-lang="hi">🇮🇳 हिन्दी</button>
+                        <button class="lang-option" data-lang="ru">🇷🇺 Русский</button>
+                        <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
+                        <button class="lang-option" data-lang="es">🇪🇸 Español</button>
+                        <button class="lang-option" data-lang="pt">🇧🇷 Português</button>
+                        <button class="lang-option" data-lang="id">🇮🇩 Indonesia</button>
+                        <button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button>
+                        <button class="lang-option" data-lang="de">🇩🇪 Deutsch</button>
+                        <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
+                    </div>
+                </div>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark/light mode" title="Theme toggle">🌙</button>
+                <a href="/portal/" class="stress-all-link">전체 도구 ↗</a>
+            </div>
+        </header>
 
     <!-- Main Container -->
     <main class="container" id="main-content">
-        <!-- Ad Banner - hidden on intro, shown on result -->
-
         <!-- Intro Screen -->
         <div class="screen intro-screen active" id="intro-screen">
-            <div class="intro-art-card">
-                <img src="/portal/img/d/hero.svg" alt="" width="440" height="248" decoding="async">
-            </div>
-            <h1 class="intro-title" data-i18n="intro.title">Free Stress Level Test - Self-Assessment</h1>
-            <p class="intro-subtitle" data-i18n="intro.subtitle">Understand your stress status</p>
-            <p class="intro-desc" data-i18n="intro.description">With 15 questions about work, relationships, health, finance, and daily life, measure your stress level and get personalized relief strategies!</p>
+            <div class="stress-intro-hero">
+                <div class="stress-intro-copy">
+                    <span class="stress-kicker">5개 영역 스트레스 점검</span>
+                    <h1 class="intro-title" data-i18n="intro.title">Free Stress Level Test - Self-Assessment</h1>
+                    <p class="intro-subtitle" data-i18n="intro.subtitle">Understand your stress status</p>
+                    <p class="intro-desc" data-i18n="intro.description">With 15 questions about work, relationships, health, finance, and daily life, measure your stress level and get personalized relief strategies!</p>
 
-            <div class="intro-primary-actions">
-                <div class="intro-meta">
-                    <span data-i18n="intro.questions">15 questions</span>
-                    <span data-i18n="intro.time">About 3 minutes</span>
-                    <span data-i18n="intro.free">Free</span>
+                    <div class="intro-primary-actions">
+                        <div class="intro-meta">
+                            <span data-i18n="intro.questions">15 questions</span>
+                            <span data-i18n="intro.time">About 3 minutes</span>
+                            <span data-i18n="intro.free">Free</span>
+                        </div>
+                        <button class="btn-start" id="btn-start" data-i18n="button.start">Start</button>
+                    </div>
                 </div>
-
-                <button class="btn-start" id="btn-start" data-i18n="button.start">Start</button>
+                <div class="stress-hero-stage" aria-hidden="true">
+                    <img src="/portal/img/d/hero.svg" alt="" width="380" height="256" decoding="async">
+                    <div class="category-preview">
+                        <span data-i18n="stress.cat_work">💼 Work/Study</span>
+                        <span data-i18n="stress.cat_health">🏥 Health</span>
+                        <span data-i18n="stress.cat_relations">👥 Relationships</span>
+                        <span data-i18n="stress.cat_finance">💰 Finance</span>
+                        <span data-i18n="stress.cat_daily">🏠 Daily Life</span>
+                    </div>
+                </div>
             </div>
 
-            <details class="about-test" open>
+            <details class="about-test">
                 <summary data-i18n="trust.summaryTitle">About this assessment: method, score bands &amp; FAQ</summary>
                 <div class="about-test-body">
                     <p data-i18n="trust.rule">This reflection adds 15 answers using a fixed rule and shows five category averages. The thresholds are DopaBrain display bands, not a validated clinical scale or population comparison.</p>
@@ -336,14 +353,6 @@
                     </div>
                 </div>
             </details>
-
-            <div class="category-preview">
-                <span data-i18n="stress.cat_work">💼 Work/Study</span>
-                <span data-i18n="stress.cat_health">🏥 Health</span>
-                <span data-i18n="stress.cat_relations">👥 Relationships</span>
-                <span data-i18n="stress.cat_finance">💰 Finance</span>
-                <span data-i18n="stress.cat_daily">🏠 Daily Life</span>
-            </div>
         </div>
 
         <!-- Question Screen -->
@@ -373,13 +382,14 @@
 
         <!-- Result Screen -->
         <div class="screen result-screen" id="result-screen">
-            <h2 class="result-title" data-i18n="result.title">Your Stress Level</h2>
-
-            <div class="result-emoji" id="result-emoji">😰</div>
-            <div class="result-level-title" id="result-level-title">Moderate</div>
-            <div class="result-level-subtitle" id="result-level-subtitle">Stress Level Summary</div>
-            <div class="result-desc" id="result-desc">Your stress assessment summary will appear here.</div>
-            <p class="about-test-note" data-i18n="trust.resultBoundary">This is an answer summary, not a diagnosis, severity scale, or population comparison.</p>
+            <div class="stress-result-hero">
+                <h2 class="result-title" data-i18n="result.title">Your Stress Level</h2>
+                <div class="result-emoji" id="result-emoji">😰</div>
+                <div class="result-level-title" id="result-level-title">Moderate</div>
+                <div class="result-level-subtitle" id="result-level-subtitle">Stress Level Summary</div>
+                <div class="result-desc" id="result-desc">Your stress assessment summary will appear here.</div>
+                <p class="about-test-note" data-i18n="trust.resultBoundary">This is an answer summary, not a diagnosis, severity scale, or population comparison.</p>
+            </div>
 
             <div class="result-primary-action" id="result-primary-action">
                 <button id="btn-story-card" class="btn-story-card" data-i18n="button.storyCard">✨ Save Diagnosis Card</button>
@@ -499,6 +509,7 @@
         </div>
 
     </main>
+    </div>
 
     <!-- Service Worker Registration -->
     <script>

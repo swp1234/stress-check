@@ -1,4 +1,4 @@
-const CACHE_NAME = 'stress-check-v11-bridge2027';
+const CACHE_NAME = 'stress-check-v12-option-d';
 const SCOPE = '/stress-check/';
 const urlsToCache = [
     './',
@@ -7,6 +7,7 @@ const urlsToCache = [
     './script.html',
     './library.html',
     './css/style.css',
+    './css/stress-d.css',
     './css/plan.css',
     './css/script.css',
     './css/library.css',
