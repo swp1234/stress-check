@@ -197,7 +197,11 @@
         const doomscrollLink = document.getElementById('doomscroll-guide-link');
         if (doomscrollLink) {
             doomscrollLink.textContent = doomscrollCta[language] || doomscrollCta.en;
-            doomscrollLink.href = `/portal/blog/${language}/doom-scrolling-mental-health-effects.html`;
+            // The guide exists in these languages only.
+            const guideReady = ['en', 'zh', 'de'].includes(language);
+            doomscrollLink.hidden = !guideReady;
+            doomscrollLink.style.display = guideReady ? '' : 'none';
+            doomscrollLink.href = `/portal/blog/${guideReady ? language : 'en'}/doom-scrolling-mental-health-effects.html`;
         }
     }
 
