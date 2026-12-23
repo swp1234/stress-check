@@ -22,7 +22,7 @@
             const lang = incoming.searchParams.get('lang'), surface = incoming.searchParams.get('surface'), source = incoming.searchParams.get('source');
             if (languages.has(lang)) { clean.searchParams.set('lang', lang); document.documentElement.lang = lang; }
             if (sources.has(source)) clean.searchParams.set('source', source);
-            if (incoming.searchParams.get('start') === '1' && surfaces.has(surface)) { clean.searchParams.set('start','1'); clean.searchParams.set('surface',surface); }
+            if (incoming.searchParams.get('start') === '1') { clean.searchParams.set('start','1'); clean.searchParams.set('surface', surfaces.has(surface) ? surface : 'other_start_link'); }
             history.replaceState({}, '', clean.pathname + clean.search + (incoming.hash || ''));
         })();
     </script>
