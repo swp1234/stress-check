@@ -53,6 +53,7 @@ class StressCheckApp {
     getAutoStartSurface() {
         if (this.getUrlParam('start') !== '1') return '';
         const surface = this.getUrlParam('surface');
+        if (/^blog_(sticky_cta|quick_check)$/.test(surface)) return surface;
         if (/^zh_cognitive_distortion_(primary|quick)$/.test(surface)) return surface;
         if (/^fr_cognitive_distortion_(primary|quick)$/.test(surface)) return surface;
         return /^es_cognitive_distortion_(primary|quick)$/.test(surface) ? surface : '';

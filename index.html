@@ -16,7 +16,7 @@
     <script>
         (() => {
             const languages = new Set(['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr']);
-            const surfaces = new Set(['zh_cognitive_distortion_primary','zh_cognitive_distortion_quick','fr_cognitive_distortion_primary','fr_cognitive_distortion_quick','es_cognitive_distortion_primary','es_cognitive_distortion_quick']);
+            const surfaces = new Set(['zh_cognitive_distortion_primary','zh_cognitive_distortion_quick','fr_cognitive_distortion_primary','fr_cognitive_distortion_quick','es_cognitive_distortion_primary','es_cognitive_distortion_quick','blog_sticky_cta','blog_quick_check']);
             const sources = new Set(['doomscroll_guide_primary','doomscroll_guide_quick','doomscroll_guide_footer']);
             const incoming = new URL(location.href), clean = new URL(location.pathname, location.origin);
             const lang = incoming.searchParams.get('lang'), surface = incoming.searchParams.get('surface'), source = incoming.searchParams.get('source');
