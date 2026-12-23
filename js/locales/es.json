@@ -227,12 +227,6 @@
     "readPill": "Ver recurso ↗",
     "disclosure": "Aviso de afiliación: como afiliado de Amazon, DopaBrain gana una comisión por las compras que cumplen los requisitos, sin coste adicional para ti."
   },
-  "bridge": {
-    "badge": "225 LABOS DE BIENESTAR GRATIS",
-    "cta": "Abrir Labo Gratis →",
-    "title": "Distingue el estrés puntual del agotamiento profundo",
-    "desc": "Complementa tu puntuación con nuestra lista gratuita y explora los 225 laboratorios que funcionan en tu navegador."
-  },
   "nextStep": {
     "high": {
       "desc": "Descubre cuánto te afectan estímulos como el ruido o la luz. No diagnostica la causa de tu estrés.",
