@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="dateModified" content="2026-12-13">
+    <meta name="dateModified" content="2026-12-23">
 
     <!-- Resource hints for external domains -->
     <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -125,7 +125,7 @@
         "availability": "https://schema.org/InStock"
       },
       "featureList": "15-question reflection, visible scoring rule, category summary, private seven-day action plan",
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-23"
     }
     </script>
 
@@ -137,10 +137,10 @@
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "Is this test a formal medical diagnosis?",
+                "name": "Is this a medical diagnosis?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. It is an educational self-reflection tool designed for personal awareness and lifestyle planning. Only licensed clinical professionals can evaluate or diagnose medical disorders."
+                    "text": "No. It is a self-reflection tool. Only a qualified health professional can assess or diagnose a condition."
                 }
             },
             {
@@ -148,31 +148,39 @@
                 "name": "Are my answers stored or shared?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Never. All calculations are executed 100% locally in your browser. No answers, scores, or categories are ever collected, logged, or sent to external servers."
+                    "text": "No. The score is worked out in your browser, and your answers and score are not sent to us. The site does use Google Analytics to count visits and button clicks."
                 }
             },
             {
                 "@type": "Question",
-                "name": "How often should I take this assessment?",
+                "name": "How often should I take it?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Once every 2 to 4 weeks, or whenever you experience significant life transitions, shifts in workload, or changes in personal routine."
+                    "text": "There is no proven schedule. If you repeat it, compare the areas rather than reading much into a difference of a few points."
                 }
             },
             {
                 "@type": "Question",
-                "name": "How can I immediately reduce acute stress?",
+                "name": "Is there a short exercise I can try for stress?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Physiological interventions such as cyclic physiological sighing (two quick inhales, slow extended exhale for 2 minutes) or brief 5-minute outdoor walking have been shown to rapidly downregulate autonomic arousal."
+                    "text": "In a 2023 randomized study, people did 5 minutes of a breathing exercise or mindfulness meditation every day for a month. Cyclic sighing, which uses long, slow exhales, improved mood more than meditation did. It is one study, so your result may differ."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What should I do if my stress score is high?",
+                "name": "What should I do if my score is high?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Review your category breakdown to locate your primary friction source, use our private 7-day action plan to reduce cognitive overload, and consult healthcare professionals if distress interferes with basic daily tasks."
+                    "text": "Check which area is highest and choose one small change there. The 7-day plan on this site can help you do that. If stress is getting in the way of daily life, contact a health professional."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Does a high score mean I have burnout?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. The World Health Organization describes burn-out as an occupational phenomenon, not a medical condition, and applies it only to work. This check also covers money, health, relationships and daily life."
                 }
             }
         ]
@@ -306,49 +314,57 @@
                     <p data-i18n="trust.rule">This reflection adds 15 answers using a fixed rule and shows five category averages. The thresholds are DopaBrain display bands, not a validated clinical scale or population comparison.</p>
                     <p class="about-test-note" data-i18n="trust.boundary">It cannot diagnose or treat a condition. Answers stay in this page and are not sent to analytics. If distress is severe, persistent, affects daily functioning, or you feel unsafe, contact a qualified professional or local emergency service.</p>
 
-                    <h4 class="about-section-heading" data-i18n="guide.methodologyTitle">Assessment Framework &amp; Purpose</h4>
-                    <p data-i18n="guide.methodologyDesc">This self-assessment explores perceived subjective tension across 5 core life dimensions: Work &amp; Study, Health &amp; Sleep, Personal Relationships, Financial Strain, and Daily Routine. Question weighting is structured around perceived situational burden (informed by Cohen's Perceived Stress Scale framework) to help users identify their single highest-friction domain rather than assign a diagnostic label.</p>
+                    <h4 class="about-section-heading" data-i18n="guide.methodologyTitle">How the score is calculated</h4>
+                    <p data-i18n="guide.methodologyDesc">You rate 15 statements from 1 to 5. Every statement counts equally, so the total runs from 15 to 75. Each of the five areas has three statements, and its result is their average rounded to a whole number out of 5.</p>
 
-                    <h4 class="about-section-heading" data-i18n="guide.bandsTitle">Understanding Score Tiers &amp; Next Actions</h4>
+                    <h4 class="about-section-heading" data-i18n="guide.bandsTitle">What the score bands mean</h4>
                     <ul class="about-guide-list">
-                        <li><strong data-i18n="guide.bandLowTitle">Low Stress (0–15):</strong> <span data-i18n="guide.bandLowDesc">Manageable background tension. Focus on maintaining current recovery routines and healthy cognitive boundaries.</span></li>
-                        <li><strong data-i18n="guide.bandModerateTitle">Moderate Stress (16–30):</strong> <span data-i18n="guide.bandModerateDesc">Accumulating strain in one or two domains. Prioritize targeted micro-breaks, daily task triage, and emotional offloading.</span></li>
-                        <li><strong data-i18n="guide.bandHighTitle">High Stress (31–45):</strong> <span data-i18n="guide.bandHighDesc">Significant friction affecting focus or physical energy. We suggest taking our structured 7-day reset plan and adjusting daily workload demands.</span></li>
-                        <li><strong data-i18n="guide.bandSevereTitle">Severe Overwhelm (46–60):</strong> <span data-i18n="guide.bandSevereDesc">Acute chronic fatigue or emotional exhaustion. We strongly recommend speaking with a licensed healthcare provider, counselor, or trusted medical support.</span></li>
+                        <li><strong data-i18n="guide.bandVeryLowTitle">Very low (15–25):</strong> <span data-i18n="guide.bandVeryLowDesc">Your average answer is near “Not at all” or “Rarely”.</span></li>
+                        <li><strong data-i18n="guide.bandLowTitle">Low (26–40):</strong> <span data-i18n="guide.bandLowDesc">Your average answer is near “Rarely” or “Sometimes”.</span></li>
+                        <li><strong data-i18n="guide.bandModerateTitle">Moderate (41–55):</strong> <span data-i18n="guide.bandModerateDesc">Your average answer is near “Sometimes” or “Often”. Look at which area scored highest and start there.</span></li>
+                        <li><strong data-i18n="guide.bandHighTitle">High (56–70):</strong> <span data-i18n="guide.bandHighDesc">Your average answer is near “Often” or “Very much”. Pick one thing to ease in the highest area, and consider talking with someone you trust.</span></li>
+                        <li><strong data-i18n="guide.bandSevereTitle">Very high (71–75):</strong> <span data-i18n="guide.bandSevereDesc">Almost every answer is “Very much”. Please consider talking with a health professional, especially if this has lasted a while.</span></li>
                     </ul>
 
-                    <h4 class="about-section-heading" data-i18n="guide.faqTitle">Frequently Asked Questions</h4>
+                    <h4 class="about-section-heading" data-i18n="guide.limitsTitle">How this differs from a research scale</h4>
+                    <p data-i18n="guide.limitsDesc">This is not the Perceived Stress Scale (PSS). The 10-question PSS asks about the last month, and the Carnegie Mellon lab that publishes it says it is not a diagnostic instrument and has no score cut-offs. Our statements and bands are our own, have not been tested in clinical research, and do not show how you compare with other people.</p>
+
+                    <h4 class="about-section-heading" data-i18n="guide.faqTitle">Frequently asked questions</h4>
                     <div class="about-faq-item">
-                        <strong class="about-faq-q" data-i18n="guide.faq1Q">Q: Is this test a formal medical diagnosis?</strong>
-                        <p class="about-faq-a" data-i18n="guide.faq1A">A: No. It is an educational self-reflection tool designed for personal awareness and lifestyle planning. Only licensed clinical professionals can evaluate or diagnose medical disorders.</p>
+                        <strong class="about-faq-q" data-i18n="guide.faq1Q">Is this a medical diagnosis?</strong>
+                        <p class="about-faq-a" data-i18n="guide.faq1A">No. It is a self-reflection tool. Only a qualified health professional can assess or diagnose a condition.</p>
                     </div>
                     <div class="about-faq-item">
-                        <strong class="about-faq-q" data-i18n="guide.faq2Q">Q: Are my answers stored or shared?</strong>
-                        <p class="about-faq-a" data-i18n="guide.faq2A">A: Never. All calculations are executed 100% locally in your browser. No answers, scores, or categories are ever collected, logged, or sent to external servers.</p>
+                        <strong class="about-faq-q" data-i18n="guide.faq2Q">Are my answers stored or shared?</strong>
+                        <p class="about-faq-a" data-i18n="guide.faq2A">No. The score is worked out in your browser, and your answers and score are not sent to us. The site does use Google Analytics to count visits and button clicks.</p>
                     </div>
                     <div class="about-faq-item">
-                        <strong class="about-faq-q" data-i18n="guide.faq3Q">Q: How often should I take this assessment?</strong>
-                        <p class="about-faq-a" data-i18n="guide.faq3A">A: Once every 2 to 4 weeks, or whenever you experience significant life transitions, shifts in workload, or changes in personal routine.</p>
+                        <strong class="about-faq-q" data-i18n="guide.faq3Q">How often should I take it?</strong>
+                        <p class="about-faq-a" data-i18n="guide.faq3A">There is no proven schedule. If you repeat it, compare the areas rather than reading much into a difference of a few points.</p>
                     </div>
                     <div class="about-faq-item">
-                        <strong class="about-faq-q" data-i18n="guide.faq4Q">Q: How can I immediately reduce acute stress?</strong>
-                        <p class="about-faq-a" data-i18n="guide.faq4A">A: Physiological interventions such as cyclic physiological sighing (two quick inhales, slow extended exhale for 2 minutes) or brief 5-minute outdoor walking have been shown to rapidly downregulate autonomic arousal.</p>
+                        <strong class="about-faq-q" data-i18n="guide.faq4Q">Is there a short exercise I can try for stress?</strong>
+                        <p class="about-faq-a" data-i18n="guide.faq4A">In a 2023 randomized study, people did 5 minutes of a breathing exercise or mindfulness meditation every day for a month. Cyclic sighing, which uses long, slow exhales, improved mood more than meditation did. It is one study, so your result may differ.</p>
                     </div>
                     <div class="about-faq-item">
-                        <strong class="about-faq-q" data-i18n="guide.faq5Q">Q: What should I do if my stress score is high?</strong>
-                        <p class="about-faq-a" data-i18n="guide.faq5A">A: Review your category breakdown to locate your primary friction source, use our private 7-day action plan to reduce cognitive overload, and consult healthcare professionals if distress interferes with basic daily tasks.</p>
+                        <strong class="about-faq-q" data-i18n="guide.faq5Q">What should I do if my score is high?</strong>
+                        <p class="about-faq-a" data-i18n="guide.faq5A">Check which area is highest and choose one small change there. The 7-day plan on this site can help you do that. If stress is getting in the way of daily life, contact a health professional.</p>
+                    </div>
+                    <div class="about-faq-item">
+                        <strong class="about-faq-q" data-i18n="guide.faq6Q">Does a high score mean I have burnout?</strong>
+                        <p class="about-faq-a" data-i18n="guide.faq6A">No. The World Health Organization describes burn-out as an occupational phenomenon, not a medical condition, and applies it only to work. This check also covers money, health, relationships and daily life.</p>
                     </div>
 
-                    <h4 class="about-section-heading" data-i18n="guide.referencesTitle">References &amp; Empirical Frameworks</h4>
+                    <h4 class="about-section-heading" data-i18n="guide.referencesTitle">Sources</h4>
                     <ul class="about-guide-list">
-                        <li>Cohen, S., Kamarck, T., &amp; Mermelstein, R. (1983). <em>A global measure of perceived stress</em>. Journal of Health and Social Behavior, 24(4), 385–396.</li>
-                        <li>American Psychological Association (APA). <em>Stress in America: Coping Mechanisms and Mind-Body Health</em>.</li>
-                        <li>World Health Organization (WHO). <em>Burn-out an "occupational phenomenon": International Classification of Diseases (ICD-11)</em>.</li>
-                        <li>Huberman, A. D., et al. (2023). <em>Brief structured respiration practices enhance mood and reduce autonomic arousal</em>. Cell Reports Medicine.</li>
+                        <li><a class="about-source-link" href="https://doi.org/10.2307/2136404" target="_blank" rel="noopener">Cohen, S., Kamarck, T., &amp; Mermelstein, R. (1983). A global measure of perceived stress. Journal of Health and Social Behavior, 24(4), 385–396.</a></li>
+                        <li><a class="about-source-link" href="https://www.cmu.edu/dietrich/psychology/stress-immunity-disease-lab/scales" target="_blank" rel="noopener">Carnegie Mellon University, Stress, Immunity &amp; Disease Lab. Perceived Stress Scale: versions and scoring notes.</a></li>
+                        <li><a class="about-source-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/" target="_blank" rel="noopener">Balban, M. Y., et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Reports Medicine.</a></li>
+                        <li><a class="about-source-link" href="https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases" target="_blank" rel="noopener">World Health Organization (2019). Burn-out an “occupational phenomenon”: International Classification of Diseases.</a></li>
                     </ul>
 
                     <div class="about-review-meta">
-                        <span data-i18n="guide.reviewDate">Editorial Review: October 2026</span> • 
+                        <span data-i18n="guide.reviewDate">Last updated: December 2026</span> • 
                         <span data-i18n="guide.reviewTeam">DopaBrain editorial</span>
                     </div>
                 </div>

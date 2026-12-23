@@ -1,4 +1,4 @@
-const CACHE_NAME = 'stress-check-v16-blog-start';
+const CACHE_NAME = 'stress-check-v17-blog-start';
 const SCOPE = '/stress-check/';
 const urlsToCache = [
     './',

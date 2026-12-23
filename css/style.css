@@ -1716,3 +1716,5 @@ details[open] > .seo-summary::after {
     color: var(--text-dim);
     text-align: center;
 }
+
+.about-source-link { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: underline; overflow-wrap: anywhere; }
