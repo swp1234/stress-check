@@ -232,5 +232,20 @@
     "cta": "Ouvrir le Labo →",
     "title": "Distinguer le stress passager du burn-out",
     "desc": "Complétez votre score avec notre liste de repères gratuite et parcourez les 225 labos qui fonctionnent dans votre navigateur."
+  },
+  "nextStep": {
+    "high": {
+      "desc": "Voyez à quel point vous réagissez au bruit, à la lumière et à d’autres stimuli. Ce test ne diagnostique pas la cause de votre stress.",
+      "cta": "Faire le test HSP →"
+    },
+    "moderate": {
+      "desc": "Faites huit choix dans une journée future imaginaire et observez la direction qui vous attire aujourd’hui.",
+      "cta": "Explorer mon moi futur →"
+    },
+    "low": {
+      "title": "Défi de 10 énigmes de QI",
+      "desc": "Pour vous changer les idées, essayez 10 énigmes de motifs qui ne demandent aucune lecture.",
+      "cta": "Essayer les 10 énigmes →"
+    }
   }
 }

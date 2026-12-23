@@ -232,5 +232,20 @@
     "cta": "Open Free Lab →",
     "title": "Separate Acute Stress from Deeper Burnout",
     "desc": "Pair your stress score with our free differential reset checklist and browse all 225 browser-local Wellness Labs."
+  },
+  "nextStep": {
+    "high": {
+      "desc": "See how strongly you react to things like noise and light. It does not diagnose the cause of your stress.",
+      "cta": "Take HSP Test →"
+    },
+    "moderate": {
+      "desc": "Make eight choices in an imagined future day and notice which direction appeals to you now.",
+      "cta": "Explore Future Self →"
+    },
+    "low": {
+      "title": "10-Puzzle IQ Challenge",
+      "desc": "For a light change of pace, try 10 pattern puzzles that need no reading.",
+      "cta": "Try the 10 Puzzles →"
+    }
   }
 }

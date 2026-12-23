@@ -232,5 +232,20 @@
     "cta": "Gratis-Lab öffnen →",
     "title": "Akuten Stress von Burnout unterscheiden",
     "desc": "Ergänzen Sie Ihr Ergebnis mit der kostenlosen Checkliste und entdecken Sie alle 225 Labs, die lokal im Browser laufen."
+  },
+  "nextStep": {
+    "high": {
+      "desc": "Finden Sie heraus, wie stark Sie auf Reize wie Lärm und Licht reagieren. Der Test stellt keine Ursache für Ihren Stress fest.",
+      "cta": "HSP-Test starten →"
+    },
+    "moderate": {
+      "desc": "Treffen Sie acht Entscheidungen in einem ausgedachten Tag der Zukunft und achten Sie darauf, welche Richtung Sie gerade anspricht.",
+      "cta": "Zukunfts-Ich-Test starten →"
+    },
+    "low": {
+      "title": "IQ-Challenge mit 10 Rätseln",
+      "desc": "Zur Abwechslung können Sie 10 Musterrätsel lösen, für die Sie nichts lesen müssen.",
+      "cta": "Die 10 Rätsel ausprobieren →"
+    }
   }
 }

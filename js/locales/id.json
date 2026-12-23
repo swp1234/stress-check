@@ -232,5 +232,20 @@
     "cta": "Buka Lab Gratis →",
     "title": "Bedakan stres sesaat dan burnout",
     "desc": "Lengkapi skor stres Anda dengan daftar periksa gratis dan jelajahi 225 lab yang berjalan di browser."
+  },
+  "nextStep": {
+    "high": {
+      "desc": "Lihat seberapa kuat reaksi Anda terhadap hal seperti suara bising dan cahaya. Tes ini tidak mendiagnosis penyebab stres Anda.",
+      "cta": "Mulai Tes HSP →"
+    },
+    "moderate": {
+      "desc": "Buat delapan pilihan dalam satu hari masa depan yang dibayangkan, lalu lihat arah mana yang menarik bagi Anda saat ini.",
+      "cta": "Mulai Tes Diri Masa Depan →"
+    },
+    "low": {
+      "title": "Tantangan 10 Teka-teki IQ",
+      "desc": "Untuk selingan ringan, coba 10 teka-teki pola yang tidak perlu membaca teks.",
+      "cta": "Coba 10 Teka-teki →"
+    }
   }
 }

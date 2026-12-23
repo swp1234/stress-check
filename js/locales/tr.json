@@ -232,5 +232,20 @@
     "cta": "Ücretsiz Labı Aç →",
     "title": "Geçici stresi tükenmişlikten ayırın",
     "desc": "Stres puanınızı ücretsiz kontrol listesiyle tamamlayın ve tarayıcınızda çalışan 225 aracın tümüne göz atın."
+  },
+  "nextStep": {
+    "high": {
+      "desc": "Gürültü ve ışık gibi uyaranlara ne kadar güçlü tepki verdiğinizi görün. Bu test stresinizin nedenini teşhis etmez.",
+      "cta": "HSP Testine başlayın →"
+    },
+    "moderate": {
+      "desc": "Hayali bir gelecek gününde sekiz seçim yapın ve şu anda hangi yönün size çekici geldiğine bakın.",
+      "cta": "Gelecekteki Ben testine başlayın →"
+    },
+    "low": {
+      "title": "10 Soruluk IQ Bulmacası",
+      "desc": "Kısa bir değişiklik için okuma gerektirmeyen 10 desen bulmacasını deneyin.",
+      "cta": "10 bulmacayı deneyin →"
+    }
   }
 }

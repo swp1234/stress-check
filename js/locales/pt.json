@@ -232,5 +232,20 @@
     "cta": "Abrir Labo Grátis →",
     "title": "Diferencie o estresse passageiro do burnout",
     "desc": "Complemente sua pontuação com nossa lista gratuita e explore os 225 laboratórios que rodam no seu navegador."
+  },
+  "nextStep": {
+    "high": {
+      "desc": "Veja o quanto estímulos como barulho e luz afetam você. O teste não diagnostica a causa do seu estresse.",
+      "cta": "Fazer o teste HSP →"
+    },
+    "moderate": {
+      "desc": "Faça oito escolhas em um dia futuro imaginado e perceba qual direção atrai você agora.",
+      "cta": "Explorar meu eu do futuro →"
+    },
+    "low": {
+      "title": "Desafio de 10 enigmas de QI",
+      "desc": "Para dar uma pausa leve, experimente 10 enigmas de padrões que não exigem leitura.",
+      "cta": "Tentar os 10 enigmas →"
+    }
   }
 }

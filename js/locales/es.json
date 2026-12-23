@@ -232,5 +232,20 @@
     "cta": "Abrir Labo Gratis →",
     "title": "Distingue el estrés puntual del agotamiento profundo",
     "desc": "Complementa tu puntuación con nuestra lista gratuita y explora los 225 laboratorios que funcionan en tu navegador."
+  },
+  "nextStep": {
+    "high": {
+      "desc": "Descubre cuánto te afectan estímulos como el ruido o la luz. No diagnostica la causa de tu estrés.",
+      "cta": "Hacer el test HSP →"
+    },
+    "moderate": {
+      "desc": "Toma ocho decisiones en un día futuro imaginado y observa qué dirección te atrae ahora.",
+      "cta": "Explorar mi yo futuro →"
+    },
+    "low": {
+      "title": "Reto de 10 acertijos IQ",
+      "desc": "Para cambiar de aires, prueba 10 acertijos de patrones que no requieren leer.",
+      "cta": "Probar los 10 acertijos →"
+    }
   }
 }
