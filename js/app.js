@@ -118,7 +118,7 @@ class StressCheckApp {
 
     getCuratedHref(key, lang) {
         const asins = {
-            burnout: '1523508842',
+            burnout: '1984818325',
             hsp: '0553062182'
         };
         const koQueries = {
