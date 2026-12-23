@@ -3,7 +3,8 @@
     "title": "Teste de Estresse Grátis Online - Autoavaliação do Nível de Estresse em 3 Minutos | DopaBrain",
     "description": "Autoavaliação de estresse grátis online. 15 perguntas, resultados instantâneos e dicas personalizadas. Comece agora!",
     "loading": "Carregando...",
-    "skipLink": "Ir para o conteúdo principal"
+    "skipLink": "Ir para o conteúdo principal",
+    "allTools": "Ver tudo ↗"
   },
   "intro": {
     "title": "Teste Gratuito de Nível de Estresse - Autoavaliação",
@@ -12,7 +13,8 @@
     "questions": "15 perguntas",
     "time": "Aproximadamente 3 minutos",
     "free": "Grátis",
-    "users": "pessoas completaram este teste"
+    "users": "pessoas completaram este teste",
+    "kicker": "Checagem de estresse em 5 áreas"
   },
   "button": {
     "start": "Começar",
@@ -180,7 +182,7 @@
     "rule": "Esta reflexão soma 15 respostas por uma regra fixa e mostra cinco médias. As faixas servem apenas à exibição DopaBrain, não são escala clínica validada nem comparação populacional.",
     "boundary": "Não diagnostica nem trata. As respostas ficam nesta página e não são enviadas à análise. Se o sofrimento for intenso, persistente, afetar o cotidiano ou você não se sentir seguro, procure um profissional qualificado ou emergência local.",
     "resultBoundary": "É um resumo das respostas, não diagnóstico, escala de gravidade ou comparação populacional.",
-    "summaryTitle": "About this assessment: method, score bands & FAQ"
+    "summaryTitle": "Sobre esta avaliação: método, faixas de pontuação e dúvidas"
   },
   "guide": {
     "methodologyTitle": "Assessment Framework & Purpose",
@@ -218,5 +220,11 @@
     "book2Desc": "Dra. Elaine N. Aron • Regulação do sistema nervoso autônomo.",
     "readPill": "Ver recurso ↗",
     "disclosure": "Nota editorial: Recursos selecionados com relevância clínica e neurobiológica."
+  },
+  "bridge": {
+    "badge": "225 LABOS DE BEM-ESTAR GRÁTIS",
+    "cta": "Abrir Labo Grátis →",
+    "title": "Diferencie o estresse passageiro do burnout",
+    "desc": "Complemente sua pontuação com nossa lista gratuita e explore os 225 laboratórios que rodam no seu navegador."
   }
 }

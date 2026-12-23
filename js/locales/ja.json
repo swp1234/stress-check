@@ -3,7 +3,8 @@
     "title": "無料オンラインストレステスト - 3分でストレスレベル自己診断 | DopaBrain",
     "description": "無料オンラインストレス自己診断でストレスレベルをチェック。15問、即時結果と個別アドバイス。今すぐ開始!",
     "loading": "読み込み中...",
-    "skipLink": "メインコンテンツへ"
+    "skipLink": "メインコンテンツへ",
+    "allTools": "一覧 ↗"
   },
   "intro": {
     "title": "無料ストレスレベルテスト - セルフチェック",
@@ -12,7 +13,8 @@
     "questions": "15の質問",
     "time": "約3分",
     "free": "無料",
-    "users": "人がこのテストを受けました"
+    "users": "人がこのテストを受けました",
+    "kicker": "5つの領域でストレスチェック"
   },
   "button": {
     "start": "開始する",
@@ -180,34 +182,34 @@
     "rule": "この振り返りは15の回答を固定ルールで合計し、5領域の平均を表示します。区分はDopaBrainの表示用で、検証済み臨床尺度や母集団比較ではありません。",
     "boundary": "診断や治療は行いません。回答はこのページ内に留まり、分析へ送信されません。苦痛が強い、続く、日常生活に影響する、または安全でないと感じる場合は、専門家や地域の緊急窓口に連絡してください。",
     "resultBoundary": "回答の要約であり、診断・重症度尺度・母集団比較ではありません。",
-    "summaryTitle": "About this assessment: method, score bands & FAQ"
+    "summaryTitle": "このチェックについて：方法・スコア区分・よくある質問"
   },
   "guide": {
-    "methodologyTitle": "Assessment Framework & Purpose",
-    "methodologyDesc": "This self-assessment explores perceived subjective tension across 5 core life dimensions: Work & Study, Health & Sleep, Personal Relationships, Financial Strain, and Daily Routine. Question weighting is structured around perceived situational burden (informed by Cohen's Perceived Stress Scale framework) to help users identify their single highest-friction domain rather than assign a diagnostic label.",
-    "bandsTitle": "Understanding Score Tiers & Next Actions",
-    "bandLowTitle": "Low Stress (0–15):",
-    "bandLowDesc": "Manageable background tension. Focus on maintaining current recovery routines and healthy cognitive boundaries.",
-    "bandModerateTitle": "Moderate Stress (16–30):",
-    "bandModerateDesc": "Accumulating strain in one or two domains. Prioritize targeted micro-breaks, daily task triage, and emotional offloading.",
-    "bandHighTitle": "High Stress (31–45):",
-    "bandHighDesc": "Significant friction affecting focus or physical energy. We suggest taking our structured 7-day reset plan and adjusting daily workload demands.",
-    "bandSevereTitle": "Severe Overwhelm (46–60):",
-    "bandSevereDesc": "Acute chronic fatigue or emotional exhaustion. We strongly recommend speaking with a licensed healthcare provider, counselor, or trusted medical support.",
-    "faqTitle": "Frequently Asked Questions",
-    "faq1Q": "Q: Is this test a formal medical diagnosis?",
-    "faq1A": "A: No. It is an educational self-reflection tool designed for personal awareness and lifestyle planning. Only licensed clinical professionals can evaluate or diagnose medical disorders.",
-    "faq2Q": "Q: Are my answers stored or shared?",
-    "faq2A": "A: Never. All calculations are executed 100% locally in your browser. No answers, scores, or categories are ever collected, logged, or sent to external servers.",
-    "faq3Q": "Q: How often should I take this assessment?",
-    "faq3A": "A: Once every 2 to 4 weeks, or whenever you experience significant life transitions, shifts in workload, or changes in personal routine.",
-    "faq4Q": "Q: How can I immediately reduce acute stress?",
-    "faq4A": "A: Physiological interventions such as cyclic physiological sighing (two quick inhales, slow extended exhale for 2 minutes) or brief 5-minute outdoor walking have been shown to rapidly downregulate autonomic arousal.",
-    "faq5Q": "Q: What should I do if my stress score is high?",
-    "faq5A": "A: Review your category breakdown to locate your primary friction source, use our private 7-day action plan to reduce cognitive overload, and consult healthcare professionals if distress interferes with basic daily tasks.",
-    "referencesTitle": "References & Empirical Frameworks",
-    "reviewDate": "Editorial Review: October 2026",
-    "reviewTeam": "DopaBrain Behavioral Science & Health Team"
+    "methodologyTitle": "チェックの枠組みと目的",
+    "methodologyDesc": "このセルフチェックは、仕事・勉強、健康・睡眠、人間関係、お金の負担、日常生活の5つの領域で感じている緊張を振り返るものです。質問は、状況をどの程度負担に感じるかを軸に構成しています（Cohenの知覚されたストレス尺度の考え方を参考）。診断名をつけるのではなく、最も負担の大きい領域に気づくことを目的としています。",
+    "bandsTitle": "スコア区分の見方と次の行動",
+    "bandLowTitle": "低いストレス（0〜15）：",
+    "bandLowDesc": "対処できる程度の緊張です。今の休息習慣と無理のない線引きを続けましょう。",
+    "bandModerateTitle": "中程度のストレス（16〜30）：",
+    "bandModerateDesc": "1〜2つの領域で負担がたまっています。短い休憩、その日の用事の優先順位づけ、気持ちの整理を優先しましょう。",
+    "bandHighTitle": "高いストレス（31〜45）：",
+    "bandHighDesc": "集中力や体力に影響が出るほどの負担です。7日間のリセットプランを試し、日々の仕事量を見直すことをおすすめします。",
+    "bandSevereTitle": "非常に強い負担（46〜60）：",
+    "bandSevereDesc": "強い疲労や感情の消耗がうかがえます。医療機関やカウンセラーなど、信頼できる専門家への相談を強くおすすめします。",
+    "faqTitle": "よくある質問",
+    "faq1Q": "Q：これは正式な医学的診断ですか？",
+    "faq1A": "A：いいえ。自分の状態に気づき、生活を整えるための教育的な振り返りツールです。病気の評価や診断ができるのは有資格の医療専門家だけです。",
+    "faq2Q": "Q：回答は保存・共有されますか？",
+    "faq2A": "A：いいえ。計算はすべてブラウザ内で行われます。回答、スコア、領域の結果が収集・記録されたり、外部サーバーに送信されたりすることはありません。",
+    "faq3Q": "Q：どのくらいの頻度で受けるとよいですか？",
+    "faq3A": "A：2〜4週間に1回、または生活の転機、仕事量や生活リズムの変化があったときが目安です。",
+    "faq4Q": "Q：今すぐストレスを和らげるには？",
+    "faq4A": "A：短く2回吸ってゆっくり長く吐く呼吸を2分間続けたり、5分ほど外を歩いたりすると、高ぶった神経が落ち着きやすいことが示されています。",
+    "faq5Q": "Q：スコアが高かったらどうすればよいですか？",
+    "faq5A": "A：領域別の結果で主な負担の原因を確認し、7日間の行動プランで頭の負荷を減らしましょう。日常生活に支障があるときは医療専門家に相談してください。",
+    "referencesTitle": "参考文献",
+    "reviewDate": "編集確認：2026年10月",
+    "reviewTeam": "DopaBrain 編集"
   },
   "curated": {
     "badge": "科学的根拠に基づく推奨図書",
@@ -218,5 +220,11 @@
     "book2Desc": "エレイン・N・アーロン博士著 • 自律神経の過覚醒を鎮める高感覚者ガイド。",
     "readPill": "リソースを見る ↗",
     "disclosure": "編集ノート：臨床的知見に基づき選定された科学的リソースです。"
+  },
+  "bridge": {
+    "badge": "無料225ウェルネスラボ",
+    "cta": "無料ラボを開く →",
+    "title": "一時的なストレスと燃え尽きを見分ける",
+    "desc": "ストレススコアとあわせて無料の見分けチェックリストを使い、ブラウザ内で動く225のラボもご覧ください。"
   }
 }

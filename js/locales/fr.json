@@ -3,7 +3,8 @@
     "title": "Test de Stress Gratuit en Ligne - Auto-évaluation du Niveau de Stress en 3 Minutes | DopaBrain",
     "description": "Auto-évaluation du stress gratuite en ligne. 15 questions, résultats instantanés et conseils personnalisés. Commencez maintenant!",
     "loading": "Chargement...",
-    "skipLink": "Aller au contenu principal"
+    "skipLink": "Aller au contenu principal",
+    "allTools": "Tout voir ↗"
   },
   "intro": {
     "title": "Test Gratuit de Niveau de Stress - Auto-évaluation",
@@ -12,7 +13,8 @@
     "questions": "15 questions",
     "time": "Environ 3 minutes",
     "free": "Gratuit",
-    "users": "personnes ont complété ce test"
+    "users": "personnes ont complété ce test",
+    "kicker": "Bilan du stress en 5 domaines"
   },
   "button": {
     "start": "Commencer",
@@ -218,5 +220,11 @@
     "book2Desc": "Dr Elaine N. Aron • Régulation du système nerveux autonome.",
     "readPill": "Voir la ressource ↗",
     "disclosure": "Note éditoriale : Ressources sélectionnées selon des critères neurobiologiques."
+  },
+  "bridge": {
+    "badge": "225 LABOS BIEN-ÊTRE GRATUITS",
+    "cta": "Ouvrir le Labo →",
+    "title": "Distinguer le stress passager du burn-out",
+    "desc": "Complétez votre score avec notre liste de repères gratuite et parcourez les 225 labos qui fonctionnent dans votre navigateur."
   }
 }

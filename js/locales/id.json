@@ -3,7 +3,8 @@
     "title": "Tes Stres Gratis Online - Penilaian Mandiri Tingkat Stres dalam 3 Menit | DopaBrain",
     "description": "Penilaian mandiri stres gratis online. 15 pertanyaan, hasil instan & tips personal. Mulai sekarang!",
     "loading": "Memuat...",
-    "skipLink": "Langsung ke konten utama"
+    "skipLink": "Langsung ke konten utama",
+    "allTools": "Semua ↗"
   },
   "intro": {
     "title": "Tes Tingkat Stres Gratis - Penilaian Mandiri",
@@ -12,7 +13,8 @@
     "questions": "15 pertanyaan",
     "time": "Sekitar 3 menit",
     "free": "Gratis",
-    "users": "orang telah menyelesaikan tes ini"
+    "users": "orang telah menyelesaikan tes ini",
+    "kicker": "Cek stres di 5 area"
   },
   "button": {
     "start": "Mulai",
@@ -180,7 +182,7 @@
     "rule": "Refleksi ini menjumlahkan 15 jawaban dengan aturan tetap dan menampilkan lima rata-rata. Rentang hanya untuk tampilan DopaBrain, bukan skala klinis tervalidasi atau perbandingan populasi.",
     "boundary": "Alat ini tidak mendiagnosis atau mengobati. Jawaban tetap di halaman ini dan tidak dikirim ke analitik. Jika tekanan berat, menetap, mengganggu keseharian, atau Anda merasa tidak aman, hubungi tenaga profesional atau layanan darurat setempat.",
     "resultBoundary": "Ini ringkasan jawaban, bukan diagnosis, skala keparahan, atau perbandingan populasi.",
-    "summaryTitle": "About this assessment: method, score bands & FAQ"
+    "summaryTitle": "Tentang penilaian ini: metode, rentang skor & tanya jawab"
   },
   "guide": {
     "methodologyTitle": "Assessment Framework & Purpose",
@@ -218,5 +220,11 @@
     "book2Desc": "Oleh Dr. Elaine N. Aron • Menyeimbangkan sensitivitas sistem saraf otonom.",
     "readPill": "Lihat Buku ↗",
     "disclosure": "Catatan editorial: Bacaan dikurasi berdasarkan bukti klinis dan neurosains."
+  },
+  "bridge": {
+    "badge": "225 LAB WELLNESS GRATIS",
+    "cta": "Buka Lab Gratis →",
+    "title": "Bedakan stres sesaat dan burnout",
+    "desc": "Lengkapi skor stres Anda dengan daftar periksa gratis dan jelajahi 225 lab yang berjalan di browser."
   }
 }

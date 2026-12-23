@@ -3,7 +3,8 @@
     "title": "Ücretsiz Online Stres Testi - 3 Dakikada Stres Seviyesi Öz Değerlendirmesi | DopaBrain",
     "description": "Ücretsiz online stres öz değerlendirmesi. 15 soru, anında sonuç ve kişisel öneriler. Hemen başlayın!",
     "loading": "Yükleniyor...",
-    "skipLink": "Ana içeriğe geç"
+    "skipLink": "Ana içeriğe geç",
+    "allTools": "Tümü ↗"
   },
   "intro": {
     "title": "Ücretsiz Stres Seviyesi Testi - Öz Değerlendirme",
@@ -12,7 +13,8 @@
     "questions": "15 soru",
     "time": "Yaklaşık 3 dakika",
     "free": "Ücretsiz",
-    "users": "kişi bu testi tamamladı"
+    "users": "kişi bu testi tamamladı",
+    "kicker": "5 alanda stres kontrolü"
   },
   "button": {
     "start": "Başla",
@@ -180,7 +182,7 @@
     "rule": "Bu düşünme aracı 15 yanıtı sabit bir kuralla toplar ve beş ortalama gösterir. Aralıklar yalnızca DopaBrain gösterimidir; doğrulanmış klinik ölçek veya nüfus karşılaştırması değildir.",
     "boundary": "Tanı veya tedavi sağlamaz. Yanıtlar bu sayfada kalır ve analitiğe gönderilmez. Sıkıntı şiddetli, kalıcı, günlük işlevi etkileyen düzeydeyse veya güvende değilseniz uzman ya da yerel acil servisle iletişime geçin.",
     "resultBoundary": "Bu bir yanıt özetidir; tanı, şiddet ölçeği veya nüfus karşılaştırması değildir.",
-    "summaryTitle": "About this assessment: method, score bands & FAQ"
+    "summaryTitle": "Bu değerlendirme hakkında: yöntem, puan aralıkları ve SSS"
   },
   "guide": {
     "methodologyTitle": "Assessment Framework & Purpose",
@@ -218,5 +220,11 @@
     "book2Desc": "Dr. Elaine N. Aron • Yüksek duyarlılıkta otonom sinir sistemi dengesi.",
     "readPill": "Kaynağı İncele ↗",
     "disclosure": "Editör notu: Klinik ve nörobiyolojik kanıtlara dayalı olarak seçilmiştir."
+  },
+  "bridge": {
+    "badge": "225 ÜCRETSİZ WELLNESS LABI",
+    "cta": "Ücretsiz Labı Aç →",
+    "title": "Geçici stresi tükenmişlikten ayırın",
+    "desc": "Stres puanınızı ücretsiz kontrol listesiyle tamamlayın ve tarayıcınızda çalışan 225 aracın tümüne göz atın."
   }
 }

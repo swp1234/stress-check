@@ -3,7 +3,8 @@
     "title": "免费在线压力测试 - 3分钟自评压力水平 | DopaBrain",
     "description": "免费在线压力自评,15道题快速检测压力水平。即时结果和个性化减压建议,立即开始!",
     "loading": "加载中...",
-    "skipLink": "跳到主内容"
+    "skipLink": "跳到主内容",
+    "allTools": "全部工具 ↗"
   },
   "intro": {
     "title": "免费压力水平测试 - 自我评估",
@@ -12,7 +13,8 @@
     "questions": "15个问题",
     "time": "约3分钟",
     "free": "免费",
-    "users": "人已经做过这个测试"
+    "users": "人已经做过这个测试",
+    "kicker": "5大领域压力自查"
   },
   "button": {
     "start": "开始",
@@ -180,7 +182,7 @@
     "rule": "本自查按固定规则汇总15个回答，并显示5个领域的平均值。分段仅用于DopaBrain页面展示，不是经过验证的临床量表或人群比较。",
     "boundary": "本工具不能诊断或治疗。回答只留在本页面，不发送到分析工具。若痛苦严重、持续、影响日常功能，或你感到不安全，请联系合格的专业人员或当地紧急服务。",
     "resultBoundary": "这只是回答摘要，不是诊断、严重程度量表或人群比较。",
-    "summaryTitle": "About this assessment: method, score bands & FAQ"
+    "summaryTitle": "关于本测评：方法、分数区间与常见问题"
   },
   "guide": {
     "methodologyTitle": "Assessment Framework & Purpose",
@@ -218,5 +220,11 @@
     "book2Desc": "伊莲·阿伦博士著 • 调节高度敏感体质自律神经的实战方案。",
     "readPill": "查看读物 ↗",
     "disclosure": "编辑说明：精选自临床神经科学推荐读物，支持独立健康研究。"
+  },
+  "bridge": {
+    "badge": "225个免费心理实验室",
+    "cta": "打开免费工具 →",
+    "title": "区分短期压力与深层倦怠",
+    "desc": "结合你的压力分数使用免费的区分清单，并浏览全部225个仅在浏览器本地运行的工具。"
   }
 }

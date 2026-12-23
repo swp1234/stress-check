@@ -664,3 +664,12 @@ html[data-dopabrain-theme="d"] .db-vc-btn.is-primary {
         grid-template-columns: 1fr !important;
     }
 }
+
+/* Phones: keep the start button inside the first screen */
+@media (max-width: 600px) {
+    .stress-intro-hero { gap: 16px; padding-top: 0; }
+    .stress-hero-stage { padding: 12px; }
+    .stress-hero-stage img { max-width: 190px; }
+    .stress-hero-stage .category-preview { display: none !important; }
+    .stress-intro-copy { gap: 8px; }
+}

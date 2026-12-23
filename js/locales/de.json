@@ -3,7 +3,8 @@
     "title": "Kostenloser Online-Stresstest - Stresslevel-Selbsteinschätzung in 3 Minuten | DopaBrain",
     "description": "Kostenlose Online-Stress-Selbsteinschätzung. 15 Fragen, sofortige Ergebnisse und persönliche Tipps. Jetzt starten!",
     "loading": "Wird geladen...",
-    "skipLink": "Zum Hauptinhalt"
+    "skipLink": "Zum Hauptinhalt",
+    "allTools": "Alle Tools ↗"
   },
   "intro": {
     "title": "Kostenloser Stresslevel-Test - Selbsteinschätzung",
@@ -12,7 +13,8 @@
     "questions": "15 Fragen",
     "time": "Etwa 3 Minuten",
     "free": "Kostenlos",
-    "users": "Menschen haben diesen Test abgeschlossen"
+    "users": "Menschen haben diesen Test abgeschlossen",
+    "kicker": "Stress-Check in 5 Bereichen"
   },
   "button": {
     "start": "Beginnen",
@@ -218,5 +220,11 @@
     "book2Desc": "Dr. Elaine N. Aron • Regulation des autonomen Nervensystems bei HSP.",
     "readPill": "Ressource ansehen ↗",
     "disclosure": "Redaktioneller Hinweis: Auf wissenschaftlicher Evidenz basierende Empfehlungen."
+  },
+  "bridge": {
+    "badge": "225 GRATIS WELLNESS-LABS",
+    "cta": "Gratis-Lab öffnen →",
+    "title": "Akuten Stress von Burnout unterscheiden",
+    "desc": "Ergänzen Sie Ihr Ergebnis mit der kostenlosen Checkliste und entdecken Sie alle 225 Labs, die lokal im Browser laufen."
   }
 }

@@ -3,7 +3,8 @@
     "title": "Test de Estrés Gratis Online - Autoevaluación del Nivel de Estrés en 3 Minutos | DopaBrain",
     "description": "Autoevaluación de estrés gratis online. 15 preguntas, resultados al instante y consejos personalizados. ¡Empieza ahora!",
     "loading": "Cargando...",
-    "skipLink": "Ir al contenido principal"
+    "skipLink": "Ir al contenido principal",
+    "allTools": "Ver todo ↗"
   },
   "intro": {
     "title": "Test Gratuito de Nivel de Estrés - Autoevaluación",
@@ -12,7 +13,8 @@
     "questions": "15 preguntas",
     "time": "Aproximadamente 3 minutos",
     "free": "Gratis",
-    "users": "personas han completado este test"
+    "users": "personas han completado este test",
+    "kicker": "Chequeo de estrés en 5 áreas"
   },
   "button": {
     "start": "Comenzar",
@@ -218,5 +220,11 @@
     "book2Desc": "Dra. Elaine N. Aron • Regulación del sistema nervioso autónomo.",
     "readPill": "Ver recurso ↗",
     "disclosure": "Nota editorial: Recursos seleccionados con base en relevancia neurobiológica."
+  },
+  "bridge": {
+    "badge": "225 LABOS DE BIENESTAR GRATIS",
+    "cta": "Abrir Labo Gratis →",
+    "title": "Distingue el estrés puntual del agotamiento profundo",
+    "desc": "Complementa tu puntuación con nuestra lista gratuita y explora los 225 laboratorios que funcionan en tu navegador."
   }
 }
