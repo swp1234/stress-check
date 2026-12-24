@@ -20,6 +20,21 @@
     <script src="/portal/js/ad-loader.js"></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
     <script>
+        // Google Analytics records the page address, so the chosen area and level leave it before the tag starts.
+        (function () {
+            var url = new URL(location.href), found = false;
+            window.stressPlanChoice = {};
+            ['focus', 'level'].forEach(function (key) {
+                var value = url.searchParams.get(key);
+                try {
+                    if (value) sessionStorage.setItem('stress-plan-' + key, value);
+                    else value = sessionStorage.getItem('stress-plan-' + key);
+                } catch (_) { /* storage blocked: the choice lasts for this view */ }
+                window.stressPlanChoice[key] = value;
+                if (url.searchParams.has(key)) { url.searchParams.delete(key); found = true; }
+            });
+            if (found) history.replaceState({}, '', url);
+        })();
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
@@ -147,7 +162,7 @@
         <a href="/portal/" data-t="moreTools">More DopaBrain tools</a>
     </footer>
 
-    <script src="js/plan.js" defer></script>
+    <script src="js/plan.js?v=20261225" defer></script>
     <script src="/portal/js/cross-promo.js" defer></script>
 </body>
 </html>

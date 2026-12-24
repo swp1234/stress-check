@@ -148,8 +148,9 @@
     };
     const focusKeys = ['work', 'relationship', 'health', 'finance', 'daily'];
     const levelKeys = ['veryLow', 'low', 'moderate', 'high', 'veryHigh'];
-    let focus = focusKeys.includes(query.get('focus')) ? query.get('focus') : 'daily';
-    let level = levelKeys.includes(query.get('level')) ? query.get('level') : 'moderate';
+    const choice = window.stressPlanChoice || {};
+    let focus = focusKeys.includes(choice.focus) ? choice.focus : 'daily';
+    let level = levelKeys.includes(choice.level) ? choice.level : 'moderate';
 
     const storageKey = () => `stress-plan:${focus}:${level}`;
     const getChecks = () => {
@@ -166,9 +167,7 @@
         gtag('event', eventName, Object.assign({
             app_name: 'stress-check',
             content_group: 'stress_plan',
-            plan_language: language,
-            plan_focus: focus,
-            plan_level: level
+            plan_language: language
         }, params));
     };
 
@@ -278,15 +277,18 @@
             area.remove();
         }
         document.getElementById('status-message').textContent = t('copied');
-        track('stress_plan_copy', { completed_days: getChecks().length });
+        track('stress_plan_copy');
     }
 
     function updateQuery() {
         const next = new URL(location.href);
         next.searchParams.set('lang', language);
-        next.searchParams.set('focus', focus);
-        next.searchParams.set('level', level);
         history.replaceState({}, '', next);
+        // The area and level stay out of the address; this tab remembers them for a reload.
+        try {
+            sessionStorage.setItem('stress-plan-focus', focus);
+            sessionStorage.setItem('stress-plan-level', level);
+        } catch (_) { /* storage blocked: the choice lasts for this view */ }
     }
 
     function init() {
@@ -319,10 +321,7 @@
         document.getElementById('day-grid').addEventListener('change', event => {
             if (!event.target.matches('input[data-day]')) return;
             saveChecks();
-            track('stress_plan_day_check', {
-                plan_day: Number(event.target.dataset.day) + 1,
-                checked: event.target.checked ? 'yes' : 'no'
-            });
+            track('stress_plan_day_check');
         });
         document.getElementById('reset-button').addEventListener('click', () => {
             localStorage.removeItem(storageKey());
@@ -331,7 +330,7 @@
         });
         document.getElementById('copy-button').addEventListener('click', copyPlan);
         document.getElementById('print-button').addEventListener('click', () => {
-            track('stress_plan_print', { completed_days: getChecks().length });
+            track('stress_plan_print');
             window.print();
         });
         document.getElementById('back-link').addEventListener('click', () => track('stress_plan_return'));
